@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Shiva - Agricultural Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#212121',
+                        'dark-surface': '#2d2d2d',
+                        'dark-card': '#3a3a3a',
+                        'dark-border': '#4a4a4a',
+                        'dark-text': '#e5e5e5',
+                        'dark-text-secondary': '#a0a0a0',
+                        'accent-green': '#10b981',
+                        'accent-green-dark': '#059669',
+                        'accent-blue': '#3b82f6',
+                        'accent-purple': '#8b5cf6',
+                        'accent-orange': '#f59e0b',
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-dark-bg min-h-screen text-dark-text flex items-center justify-center">
+    <div class="text-center">
+        <div class="text-8xl mb-6">🌱</div>
+        <h1 class="text-4xl font-bold text-dark-text mb-4">Deep Shiva</h1>
+        <p class="text-xl text-dark-text-secondary mb-8">Agricultural Assistant Platform</p>
+        <div class="animate-pulse">
+            <p class="text-dark-text-secondary">Redirecting to login...</p>
+        </div>
+    </div>
+
+    <script>
+        // Redirect to login page
+        setTimeout(() => {
+            window.location.href = 'login.html';
+        }, 2000);
+    </script>
+</body>
+</html>
